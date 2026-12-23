@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#191b1a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Terra di Ruggine">
+  <meta name="description" content="Uno sparatutto post-apocalittico originale, giocabile su iPhone.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Terra di Ruggine</title>
+</head>
+<body>
+  <main id="game">
+    <canvas id="world" aria-label="Scenario di gioco"></canvas>
+    <div class="vignette"></div>
+    <div id="hud" hidden>
+      <div class="topbar">
+        <div class="brand">TERRA<span>DI</span>RUGGINE <small>FRONTIERA 01</small></div>
+        <div class="wave">ONDATA <strong id="wave">01</strong><small id="remaining">0 MINACCE</small></div>
+      </div>
+      <div class="crosshair"><i></i></div>
+      <div id="message" aria-live="polite"></div>
+      <div class="bottom">
+        <div class="health"><small>INTEGRITÀ</small><strong id="health">100</strong><div class="bar"><i id="health-bar"></i></div></div>
+        <div class="ammo"><small>MUNIZIONI</small><strong><span id="ammo">12</span><em> / 12</em></strong><button id="reload" type="button">RICARICA ↻</button></div>
+      </div>
+      <div id="move" class="control"><div class="stick"></div><span>MUOVITI</span></div>
+      <div id="look" aria-label="Trascina per guardarti intorno"></div>
+      <button id="fire" type="button" aria-label="Spara">✦<small>FUOCO</small></button>
+    </div>
+    <section id="overlay" class="overlay">
+      <div class="panel">
+        <div class="eyebrow">◈ &nbsp; UN GIOCO ORIGINALE &nbsp; / &nbsp; 01</div>
+        <h1>TERRA <span>DI</span><br><b>RUGGINE</b></h1>
+        <p class="tagline">LA FRONTIERA NON PERDONA.</p>
+        <p>Esplora le rovine, affronta gli assaltatori e sopravvivi a ondate sempre più pericolose.</p>
+        <div class="instructions"><span>◉ <b>SINISTRA</b> muoviti</span><span>↔ <b>DESTRA</b> guarda</span><span>✦ <b>FUOCO</b> spara</span></div>
+        <button id="start" type="button">ENTRA NELLA FRONTIERA <span>→</span></button>
+        <small>Su computer: WASD, frecce o mouse, clic / spazio per sparare, R per ricaricare.</small>
+      </div>
+    </section>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
